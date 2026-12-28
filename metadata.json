@@ -1,0 +1,6 @@
+{
+  "name": "PHUOC DATA STRUCTURES LAB",
+  "description": "Phòng thực hành tương tác chuyên sâu về Binary Search Tree (BST) và cây cân bằng AVL dành cho sinh viên CNTT và Sư phạm Tin học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
